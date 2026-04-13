@@ -1,0 +1,24 @@
+{
+  "project_id": "project_20260412_200423",
+  "thesis": "This lecture introduces an agentic, hierarchical flow architecture to overcome the challenges of generating long, coherent text documents with AI, specifically demonstrating its application in creating movie screenplays.",
+  "scope": "The lecture will cover the inherent difficulties AI faces in generating long-form content, the hierarchical structure of screenplays, and how a multi-agent system (Premise, Arc, Sequence, and Scene agents) can be designed to produce coherent screenplays. It will also introduce the concept of enhancement agents and the generalizability of this architecture to other document types.",
+  "audience": "Developers, AI practitioners, and anyone interested in advanced natural language generation techniques and agentic workflows for creating long-form content.",
+  "learning_objectives": [
+    "Understand the limitations of 'one-shot' AI generation for long documents, such as screenplays.",
+    "Learn about the hierarchical structure of movie screenplays (Premise, Story Arc, Sequences, Scenes).",
+    "Grasp the concept of an agentic flow where specialized agents handle different hierarchical levels of content generation.",
+    "Identify the roles and inputs/outputs of Premise, Arc, Sequence, and Scene agents in a screenplay generation pipeline.",
+    "Understand how enhancement agents can be integrated into the workflow to improve intermediate outputs.",
+    "Recognize the broader applicability of this hierarchical agentic architecture for generating various long text documents beyond screenplays.",
+    "Gain practical insight into building and modifying AI agentic flows for creative content generation."
+  ],
+  "prerequisites": [],
+  "key_takeaways": [
+    "AI struggles with maintaining global coherence and avoiding context drift when generating long documents in a single pass.",
+    "A hierarchical, agentic approach breaks down the complex task of long-form generation into manageable, interconnected steps.",
+    "Screenplays provide an ideal use case due to their inherent hierarchical structure (Premise -> Arc -> Sequences -> Scenes).",
+    "Dedicated agents, each with specific responsibilities, pass structured JSON outputs as context to subsequent agents, ensuring coherence.",
+    "Enhancement agents can be employed between generation stages to refine and improve the quality of the generated content.",
+    "The agentic flow architecture for screenplays is highly generalizable and can be adapted to generate other long documents like books, podcasts, and business plans."
+  ]
+}

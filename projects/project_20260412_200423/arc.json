@@ -1,0 +1,89 @@
+{
+  "project_id": "project_20260412_200423",
+  "flow_summary": "This lecture introduces an agentic, hierarchical flow architecture designed to overcome the inherent challenges AI faces in generating long, coherent text documents. Focusing on movie screenplays as a concrete example, the architecture leverages specialized agents (Premise, Arc, Sequence, Scene) to progressively build content from high-level concepts to detailed scenes, ensuring global coherence. The lecture will also cover how 'enhancement agents' can refine intermediate outputs and demonstrate the broader applicability of this architecture to various other document types.",
+  "phases": [
+    {
+      "name": "Introduction to Long-Form Content Generation Challenges",
+      "intent": "To introduce the problem of generating long, coherent text with AI, highlighting the limitations of 'one-shot' approaches, and setting the stage for the proposed agentic solution.",
+      "slide_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Understanding Screenplay Hierarchy as a Use Case",
+      "intent": "To explain the inherent hierarchical structure of movie screenplays, demonstrating why they serve as an ideal and illustrative example for a multi-agent generation system.",
+      "slide_indices": [
+        4
+      ]
+    },
+    {
+      "name": "Overview of the Agentic Screenplay Generation Flow",
+      "intent": "To provide a high-level conceptual understanding of the end-to-end multi-agent, hierarchical architecture used for generating screenplays.",
+      "slide_indices": [
+        5
+      ]
+    },
+    {
+      "name": "The Premise Agent - Defining the Core Story",
+      "intent": "To detail the function, user interaction, and structured JSON output of the Premise Agent, which establishes the foundational elements like title, logline, characters, and conflict of the movie.",
+      "slide_indices": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "The Arc Agent - Structuring the High-Level Plot",
+      "intent": "To explain how the Arc Agent takes the premise as context and develops the story's high-level progression across multiple acts, including key dramatic questions and turning points.",
+      "slide_indices": [
+        10,
+        11
+      ]
+    },
+    {
+      "name": "The Sequence Agent - Developing Detailed Plot Segments",
+      "intent": "To describe the automated process of the Sequence Agent, which breaks down story acts into more detailed narrative sequences, using both global movie context and local progression.",
+      "slide_indices": [
+        12,
+        13
+      ]
+    },
+    {
+      "name": "The Scene Agent - Generating Granular Action and Dialogue",
+      "intent": "To illustrate how the Scene Agent translates sequences into specific, granular scenes, complete with sluglines, actions, and dialogues, maintaining coherence at the most detailed level.",
+      "slide_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "name": "Enhancing and Generalizing the Agentic Architecture",
+      "intent": "To introduce the concept of 'enhancement agents' for refining intermediate outputs and to demonstrate the broader applicability of this hierarchical agentic flow to other long text documents beyond screenplays.",
+      "slide_indices": [
+        16,
+        17
+      ]
+    },
+    {
+      "name": "Practical Application and Next Steps",
+      "intent": "To prepare the audience for a hands-on coding session, outlining practical exercises to build, enhance, and adapt the agentic flow for creative content generation.",
+      "slide_indices": [
+        18
+      ]
+    }
+  ],
+  "bridging_notes": [
+    "We start by understanding the general problem of AI generating long texts and why 'one-shot' methods fail.",
+    "Now that we understand the challenge, let's look at screenplays, which, with their inherent structure, offer a perfect blueprint for a hierarchical solution.",
+    "Having seen why screenplays are a good fit, let's get a high-level view of how our multi-agent system tackles this hierarchy.",
+    "Let's dive into the first agent in our flow: the Premise Agent, which lays the groundwork for our story.",
+    "With the core premise defined, the Arc Agent takes over to sculpt the high-level narrative journey of our movie.",
+    "Once the story arc is established, the Sequence Agent automatically breaks down each act into digestible narrative sequences.",
+    "Building on the sequences, the Scene Agent then generates the detailed, moment-by-moment action and dialogue that make up the film.",
+    "Having established the core generation process, we'll now explore how to improve the quality of our outputs and adapt this powerful architecture for various other document types.",
+    "Finally, we'll bridge theory with practice, moving into a coding session where you can apply these concepts to build and modify your own agentic flows."
+  ]
+}

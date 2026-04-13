@@ -8,10 +8,21 @@ __pycache__/
 dist/
 build/
 .eggs/
+.venv/
 
-# Local one-off scripts (e.g. T2 script → scenes import); not part of Awesome-O package
+# Local tooling (not part of the graded package)
 tools/
 
-# Tools / editor
+# Editor / OS
 .ruff_cache/
 *.sublime-workspace
+.DS_Store
+# Cursor/IDE scratch buffers (often accidentally contain secrets)
+Untitled
+Untitled.*
+
+# Generated lecture media (do not commit PNG / MP3 / MP4)
+**/slide_images/*.png
+**/audio/*.mp3
+**/segments/*.mp4
+*.mp4
